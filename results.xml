@@ -1,0 +1,38 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="3" errors="0" time="0.909665">
+<testsuite name="tags.spec.js" timestamp="2026-11-30T11:46:16.548Z" hostname="chromium" tests="2" failures="0" skipped="1" time="0.01" errors="0">
+<testcase name="works" classname="tags.spec.js" time="0.01">
+</testcase>
+<testcase name="broke" classname="tags.spec.js">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="tags.spec.js" timestamp="2026-11-30T11:46:16.548Z" hostname="firefox" tests="2" failures="0" skipped="1" time="0.01" errors="0">
+<testcase name="works" classname="tags.spec.js" time="0.01">
+</testcase>
+<testcase name="broke" classname="tags.spec.js">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="tags.spec.js" timestamp="2026-11-30T11:46:16.548Z" hostname="webkit" tests="2" failures="0" skipped="1" time="0.01" errors="0">
+<testcase name="works" classname="tags.spec.js" time="0.01">
+</testcase>
+<testcase name="broke" classname="tags.spec.js">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
